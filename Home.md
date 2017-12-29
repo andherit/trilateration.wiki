@@ -14,4 +14,4 @@ The [Stanford bunny](https://en.wikipedia.org/wiki/Stanford_bunny) is a test mod
 
 We use the original mesh containing 69,451 faces. However we have cancelled few orphan vertices which were not linked to any face.
 
-On an average PC, the fast computation is done in 0.35 sec (CPU time). The slow option, taking into account more accurately the diffraction, needs a time roughly equals to the number of vertices times the fast option CPU time. On the same PC, it takes 9 min. The maximum different between both runs is 0.7% .
+On an average PC, the fast computation is done in 0.35 sec (CPU time). The slow option, taking into account more accurately the diffraction, needs a time roughly equals to the number of vertices times the fast option CPU time. On the same PC, it takes 9 min. The maximum difference between both runs is 0.7% .
