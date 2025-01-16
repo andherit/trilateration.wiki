@@ -1,4 +1,4 @@
-# The trilateration module
+# The fortran trilateration module
 
 The trilateration module is a Fortran 90 module containing tools to compute the geodesic distance on a 3D surface represented by an unstructured mesh. The name comes from the local scheme technique we use. It is a double [trilateration](https://en.wikipedia.org/wiki/Trilateration).
 
