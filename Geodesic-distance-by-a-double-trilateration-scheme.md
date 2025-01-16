@@ -5,6 +5,9 @@ The trilateration module is a Fortran 90 module containing tools to compute the 
 The aim is also to use the same technique for the shortest travelling time both on heterogeneous 3D surface and volume. The path will be computed _a posteriori_ with a back ray tracing technique based also on the trilateration.
 
 ## What is a trilateration ?
+The trilateration technique determines a position using distances, while triangulation relies on azimuths. Our approach, termed a _double-trilateration scheme_, employs the trilateration equations twice.
+
+The first application of trilateration places the cell of interest within a local Cartesian reference system. The second application locates the virtual source point within this local reference system, from which we compute the distances.
 ## What is the fast option ?
 ## Examples
 ### The Stanford bunny
